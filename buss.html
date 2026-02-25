@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>Bus Pass Application
+
+    </title>
+</head>
+<body>
+    <CENTER><h1><b>TELANGANA STATE ROAD TRANSPORT CORPORATION</b></h1></CENTER>
+    <H2><B><CENter>GENERAL BUS PASS APPLICATION</CENter></B></H2>
+   <form action="" method="get"> <FIELDset>
+        <LEGend>Applicant Details</LEGend>
+        <center>
+            <table>
+            <tr><label for="name">Name *</label>
+        <input type="text" id="name" value="" name="name" maxlength="24" required>&nbsp;&nbsp;&nbsp;&nbsp;
+        <label for="guardian">Father's/Guardian's Name *</label>
+        <input type="text" id="guardian" value="" name="guardian" required></tr></table><br>
+        <table><tr><label for="date">Date Of Birth*</label>
+        <input type="date" id="date" name="date" required>&NonBreakingSpace;&nbsp;&nbsp;&nbsp;
+        <h>Gender *</h>
+        <input type="radio" name="gender" value="Male" required>Male
+        <input type="radio" name="gender" value="Female" required>Female</tr></table><br>
+        <table><tr><label for="age">Age As on :</label>
+        <input type="text" id="age" name="age" requried maxlength="12">&nbsp;&nbsp;&nbsp;&nbsp;
+        <label for="aadhar">Aadhar no:</label>
+        <input type="tel" id="aadhar" name="aadhar" required maxlength="12"></tr></table><br>
+        <table><tr><label for="whatsapp">Whatsapp No:</label>
+        <input type="tel" id="whatsapp" name="whatsapp" maxlength="10" required>&nbsp;&nbsp;&nbsp;&nbsp;
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" required><br>
+        <label for="photo">Photo</label>
+        <input type="file" id="photo" name="photo" accept=".pdf" required></tr></table></center>
+    </FIELDset>
+    <fieldset>
+        <legend>Residential Address</legend>
+        <center><table><tr><label for="address">Address :</label>
+        <textarea name="address" id="address" role="400" cols="50"></textarea>&nbsp;&nbsp;&nbsp;&nbsp;
+        <label for="district">District</label>
+        <select name="district" required>
+        <option value="select"disabled selected>---select---</option>
+        <option value="Hyderabad">Hyderabad</option>
+        <option value="	Warangal">	Warangal</option>
+        <option value="Nizamabad">Nizamabad</option>
+        <option value="Karimnagar">Karimnagar</option></select></tr></table><br>
+        <table><tr><label for="mandal">Mandal</label>
+        <select name="mandal" id="mandal" required>
+            <option value="select" disabled selected>---select---</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Warangal">Warangal</option>
+            <option value="Karimnagar">Karimnagar</option>
+        </select>&nbsp;&nbsp;&nbsp;&nbsp;
+        <label for="village">village*</label>
+        <select name="village" id="village" required>
+            <option value="select" disabled selected>---select---</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Warangal">Warangal</option>
+            <option value="Karimnagar">Karimnagar</option>
+        </select></tr></table><br>
+        <label for="pincode">Pincode</label>
+        <input type="tel" id="pincode" name="pincode" required>
+    </fieldset></center>
+    <fieldset>
+        <legend>Pass Type Details*</legend>
+        <center><table><tr><label for="city">City</label>
+        <select name="city" id="city" required>
+            <option value="select" disabled selected>---select---</option>
+            <option value="Hyderabad">Hyderabad</option>
+            <option value="Warangal">Warangal</option>
+            <option value="Karimnagar">Karimnagar</option>
+        </select>&nbsp;&nbsp;&nbsp;&nbsp;
+        <label for="passtype*">Pass type</label>
+        <select name="passtype" id="passtype" required>
+            <option value="select" disabled selected>---select---</option>
+            <option value="General Bus Tickets (GBT)">General Bus Tickets (GBT)</option>
+            <option value="student passes">student passes</option>
+            <option value="Monthly Season Tickets (MST)">Monthly Season Tickets (MST)</option>
+            <option value="specialized passes for journalists">specialized passes for journalists</option>
+        </select></tr></table></center>
+         </fieldset>
+        <fieldset>
+            <legend>Mode  Of payment & Pass collection*</legend>
+            <center><table><tr><label for="paymentmode">Payment Mode</label>
+            <select name="paymentmode" id="paymentmode"required>
+                <option value="select payment mode">select payment mode"</option>
+                <option value="online payment">online payment</option>
+                <option value="payment at counter">payment at counte</option>
+            </select>&nbsp;&nbsp;&nbsp;&nbsp;
+            <label for="passdelivery">Pass Delivery Mode</label>
+            <select name="passdelivery" id="passdelivery" required>
+                <option value="select pass delivery mode">select pass delivery mode</option>
+                <option value="At Counter">At Counter</option>
+            </select></tr></table><br>
+            <label for="center">Center At Which You Want To Collect The Pass</label>
+            <select name="center" id="center"requried>
+                <option value="select" disabled selected>---select---</option>
+                <option value="Hyderabad">Hyderabad</option>
+                <option value="Warangal">Warangal</option>
+                <option value="Karimnagar">Karimnagar</option>
+            </select></center>
+        </fieldset>
+<center><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWFT9-A17KCQ3v3EjeudgbCmDqMCZor03XqA&s" alt="" height="40" width="40">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpudsG6K7X3Ifj37QyV4nqgzbknV2wwsq0QQ&s" alt="captcha" height="40" width="40"></center><br>
+
+   <center><input type="text" name ="name"></center>
+   <center><button>Submit</button></center>
+
+
+
+
+
+</form>
+    
+</body>
+</html>
